@@ -63,7 +63,7 @@
         android:orientation="vertical" >
 
         <Button
-            android:id="@+id/button"
+            android:id="@+id/bot"
             android:layout_width="187dp"
             android:layout_height="wrap_content"
             android:text="INICIAR"
